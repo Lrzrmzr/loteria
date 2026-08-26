@@ -7,6 +7,7 @@ import { Menu, Sparkles, Trophy, Gamepad2, Ticket } from "lucide-react";
 import { Logo } from "./logo";
 import { WalletChip } from "./wallet-chip";
 import { UserMenu } from "./user-menu";
+import { ThemeToggle } from "./theme-toggle";
 import { useAuthStore } from "@/stores/auth-store";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, SheetClose } from "@/components/ui/sheet";
@@ -61,6 +62,8 @@ export function SiteHeader() {
               <Button render={<Link href="/registro" />} nativeButton={false}>Crear cuenta</Button>
             </div>
           )}
+
+          <ThemeToggle />
 
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger render={<Button variant="ghost" size="icon" className="md:hidden" />}>
